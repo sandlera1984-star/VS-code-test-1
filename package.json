@@ -1,0 +1,18 @@
+{
+  "name": "vs-code-test-1",
+  "version": "1.0.0",
+  "description": "Local web app to generate images from prompts using the built-in OpenAI API key.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "openai",
+    "dall-e",
+    "image-generation"
+  ],
+  "author": "",
+  "license": "ISC"
+}
