@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpenAI Image Generator</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <header>
+          <p class="eyebrow">DALL·E powered</p>
+          <h1>Prompt to picture</h1>
+          <p class="lede">
+            Describe what you want to see, and we will generate a fresh image using
+            the built-in OpenAI API key on this server.
+          </p>
+        </header>
+        <form id="prompt-form" class="prompt-form">
+          <label for="prompt">Enter your prompt</label>
+          <div class="field-row">
+            <textarea
+              id="prompt"
+              name="prompt"
+              rows="3"
+              placeholder="A watercolor painting of a lighthouse on a stormy night"
+              required
+            ></textarea>
+            <button type="submit" id="generate-btn">Generate</button>
+          </div>
+        </form>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <div id="result" class="result" hidden>
+          <img id="generated-image" alt="Generated artwork" />
+          <a id="download" class="download" href="#" download>Download image</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
